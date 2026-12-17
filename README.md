@@ -41,23 +41,12 @@ The frequency of oscillation is given by fo = 1/2πRC
 ## TABULATION
 ## WEIN BRIDGE
 
-| S.NO | Amplitude (Volts) | Time Period (ms) | Frequency (Hz) |
-|------|-------------------|------------------|----------------|
-| 1    |                   |                  |                |
-| 2    |                   |                  |                |
-| 3    |                   |                  |                |
-| 4    |                   |                  |                |
-| 5    |                   |                  |                |
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/fc2dea88-c42f-4ddb-bf7d-86d8514b0920" />
+
 
 ## RC PHASE SHIFT
 
-| S.NO | Amplitude (Volts) | Time Period (ms) | Frequency (Hz) |
-|------|-------------------|------------------|----------------|
-| 1    |                   |                  |                |
-| 2    |                   |                  |                |
-| 3    |                   |                  |                |
-| 4    |                   |                  |                |
-| 5    |                   |                  |                |
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/ddc92828-cb21-4c1c-8751-9c6bb4a5ae24" />
 
 ## DESIGN:
 ## RC PHASE SHIFT OSCILLATOR
@@ -89,7 +78,8 @@ PROCEDURE:
 3.	Measure the output wave frequency and amplitude
 
 ## OUTPUT
-PASTE UR GRAPH 
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/d37f49e2-edf8-4379-a749-f66256f23756" />
+
 
 ## RESULT
 Thus the RC Phase Shift and Wien Bridge oscillators are designed and tested using op-amp IC 741.
